@@ -36,7 +36,6 @@
   <string name="upload_completed_notification_title">%1$s আপল\'ড কৰা হ\'ল!</string>
   <string name="upload_completed_notification_text">আপোনাৰ আপল\'ড চাবলৈ টেপ্‌ কৰক</string>
   <string name="upload_progress_notification_title_start" fuzzy="true">%1$s আপল\'ড আৰম্ভ হৈছে</string>
-  <string name="upload_progress_notification_title_in_progress">%1$s আপল\'ড হৈছে</string>
   <string name="upload_progress_notification_title_finishing">%1$s আপল\'ড শেষ হৈছে</string>
   <string name="upload_failed_notification_title" fuzzy="true">%1$s আপল\'ড ব্যৰ্থ হৈছে</string>
   <string name="upload_failed_notification_subtitle">চাবৰ বাবে স্পৰ্শ কৰক</string>
@@ -127,6 +126,7 @@
   <string name="delete_helper_ask_spam_selfie" fuzzy="true">এটা ছেল্ফি</string>
   <string name="delete_helper_ask_spam_blurry" fuzzy="true">ধোঁৱা-ধোঁৱা</string>
   <string name="delete_helper_ask_spam_nonsense" fuzzy="true">অৰ্থহীন</string>
+  <string name="delete_helper_ask_spam_other">অনান্য</string>
   <string name="delete_helper_ask_reason_copyright_logo">ল\'গ\'</string>
   <string name="delete_helper_ask_alert_set_positive_button_reason">কাৰণ এয়া</string>
 </resources>

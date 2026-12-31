@@ -1,5 +1,6 @@
 package fr.free.nrw.commons.nearby;
 
+import static fr.free.nrw.commons.bookmarks.locations.BookmarksLocationsKt.bookmarkKey;
 import static fr.free.nrw.commons.utils.LengthUtils.computeDistanceBetween;
 import static fr.free.nrw.commons.utils.LengthUtils.formatDistanceBetween;
 
@@ -22,6 +23,8 @@ public class NearbyController extends MapController {
 
     private final NearbyPlaces nearbyPlaces;
     public static final int MAX_RESULTS = 1000;
+    // Flag to track if an internal upload flow is active.
+    public boolean isInternalUploadInProgress = false;
     public static double currentLocationSearchRadius = 10.0; //in kilometers
     public static LatLng currentLocation; // Users latest fetched location
     public static LatLng latestSearchLocation; // Can be current and camera target on search this area button is used
@@ -187,6 +190,23 @@ public class NearbyController extends MapController {
         final boolean returnClosestResult, final boolean checkingAroundCurrentLocation,
         final boolean shouldQueryForMonuments, @Nullable final String customQuery)
         throws Exception {
+        return loadAttractionsFromLocation(currentLatLng, screenTopRight, screenBottomLeft,
+            searchLatLng, returnClosestResult, checkingAroundCurrentLocation,
+            shouldQueryForMonuments, customQuery, false);
+    }
+
+    /**
+     * Same as above, and when onlyNeedsPhoto is set, places that already have a picture are not
+     * fetched at all.
+     *
+     * @param onlyNeedsPhoto Whether to only fetch places without a picture
+     */
+    public NearbyPlacesInfo loadAttractionsFromLocation(final LatLng currentLatLng,
+        final fr.free.nrw.commons.location.LatLng screenTopRight,
+        final fr.free.nrw.commons.location.LatLng screenBottomLeft, final LatLng searchLatLng,
+        final boolean returnClosestResult, final boolean checkingAroundCurrentLocation,
+        final boolean shouldQueryForMonuments, @Nullable final String customQuery,
+        final boolean onlyNeedsPhoto) throws Exception {
 
         Timber.d("Loading attractions near %s", searchLatLng);
         NearbyPlacesInfo nearbyPlacesInfo = new NearbyPlacesInfo();
@@ -198,7 +218,7 @@ public class NearbyController extends MapController {
 
         List<Place> places = nearbyPlaces.getFromWikidataQuery(currentLatLng, screenTopRight,
             screenBottomLeft, Locale.getDefault().getLanguage(), shouldQueryForMonuments,
-            customQuery);
+            customQuery, onlyNeedsPhoto);
 
         if (null != places && places.size() > 0) {
             LatLng[] boundaryCoordinates = {
@@ -312,12 +332,15 @@ public class NearbyController extends MapController {
      */
     @MainThread
     public static void updateMarkerLabelListBookmark(Place place, boolean isBookmarked) {
+        String key = bookmarkKey(place);
+        if (key == null) {
+            return;
+        }
         for (ListIterator<MarkerPlaceGroup> iter = markerLabelList.listIterator();
             iter.hasNext(); ) {
             MarkerPlaceGroup markerPlaceGroup = iter.next();
-            if (markerPlaceGroup.getPlace().getWikiDataEntityId()
-                .equals(place.getWikiDataEntityId())) {
-                iter.set(new MarkerPlaceGroup(isBookmarked, place));
+            if (key.equals(bookmarkKey(markerPlaceGroup.getPlace()))) {
+                iter.set(new MarkerPlaceGroup(isBookmarked, markerPlaceGroup.getPlace()));
             }
         }
     }

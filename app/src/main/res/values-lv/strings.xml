@@ -28,7 +28,6 @@
   <string name="uploading_started">Augšupielāde sākās!</string>
   <string name="upload_completed_notification_title">%1$s augšupielādēti!</string>
   <string name="upload_progress_notification_title_start" fuzzy="true">Uzsāk %1$s augšupielādi</string>
-  <string name="upload_progress_notification_title_in_progress">%1$s augšupielādēti</string>
   <string name="upload_progress_notification_title_finishing">Pabeidz %1$s augšupielādi</string>
   <string name="upload_failed_notification_title" fuzzy="true">Neizdevās augšupielādēt %1$s</string>
   <string name="upload_failed_notification_subtitle">Pieskarieties, lai skatītu</string>
@@ -174,6 +173,7 @@
   <string name="delete_helper_show_deletion_title_failed">Neizdevās</string>
   <string name="delete_helper_ask_spam_selfie" fuzzy="true">Pašbilde</string>
   <string name="delete_helper_ask_spam_blurry" fuzzy="true">Miglains</string>
+  <string name="delete_helper_ask_spam_other">Cits</string>
   <string name="delete_helper_ask_reason_copyright_internet_photo">Nejaušs foto no interneta</string>
   <string name="delete_helper_ask_reason_copyright_logo">Logotips</string>
   <string name="account_created">Konts izveidots!</string>

@@ -22,8 +22,10 @@
 * Suyama
 * Takot
 * Tamaki Wakita
+* Tensama0415
 * Tmv
 * Whym
+* YeBoy371
 * Yusuke1109
 * Yuukin0248
 * もなー(偽物)
@@ -55,10 +57,6 @@
   </plurals>
   <plurals name="multiple_uploads_title">
     <item quantity="other">%1$d 件のアップロード</item>
-  </plurals>
-  <plurals name="share_license_summary">
-    <item quantity="one">この画像は%1$sライセンスのもとにアップロードされます</item>
-    <item quantity="other">これらの画像は%1$sライセンスのもとにアップロードされます</item>
   </plurals>
   <plurals name="upload_count_title">
     <item quantity="other">%1$d 件のアップロード</item>
@@ -96,8 +94,7 @@
   <string name="uploading_queued">アップロードは待機中です（限定接続モードが有効）</string>
   <string name="upload_completed_notification_title">%1$s をアップロードしました!</string>
   <string name="upload_completed_notification_text">アップロードしたものを表示するにはタップしてください</string>
-  <string name="upload_progress_notification_title_start">%1$s のアップロードを開始中</string>
-  <string name="upload_progress_notification_title_in_progress">%1$s をアップロード中</string>
+  <string name="upload_progress_notification_title_start">アップロードを開始中: %1$s</string>
   <string name="upload_progress_notification_title_finishing">%1$s のアップロードを完了中</string>
   <string name="upload_failed_notification_title">%1$s のアップロードに失敗しました</string>
   <string name="upload_paused_notification_title">%1$sのアップロードに失敗しました</string>
@@ -162,6 +159,7 @@
   <string name="no_uploads_yet">まだ写真をアップロードしていません。</string>
   <string name="menu_retry_upload">再試行</string>
   <string name="menu_cancel_upload">キャンセル</string>
+  <string name="language_search_type_language_name">言語名を入力</string>
   <string name="language_search_recent_searches">最近の検索</string>
   <string name="language_search_all_languages">すべての言語</string>
   <string name="media_upload_policy">この画像の投稿に当たり、私はこれが自分自身の作品であり、著作権のあるコンテンツや自撮りは含まれず&lt;a href=\"https://commons.wikimedia.org/wiki/Commons:Policies_and_guidelines\"&gt;Wikimedia Commons の方針&lt;/a&gt;に従っていると宣言します。</string>
@@ -239,8 +237,8 @@
   <string name="welcome_image_llamas">リャマ</string>
   <string name="welcome_image_rainbow_bridge">レインボーブリッジ</string>
   <string name="welcome_image_tulip">チューリップ</string>
-  <string name="welcome_image_welcome_wikipedia" fuzzy="true">ウィキペディアへようこそ</string>
-  <string name="welcome_image_welcome_copyright" fuzzy="true">著作権について</string>
+  <string name="welcome_image_welcome_wikipedia">一般的なウィキペディア記事の概略図です。</string>
+  <string name="welcome_image_welcome_copyright">著作権マークが斜線で消された書類の束の絵です。</string>
   <string name="welcome_image_sydney_opera_house">シドニーオペラハウス</string>
   <string name="cancel">キャンセル</string>
   <string name="navigation_drawer_open">開く</string>
@@ -423,7 +421,6 @@
   <string name="deletion_reason_bad_for_my_privacy">自分のプライバシーを傷つけると気がつきました</string>
   <string name="deletion_reason_no_longer_want_public">以前とは考えが変わりました。今後は公衆の場で自分の画像を公開したくありません</string>
   <string name="deletion_reason_not_interesting">残念ですがこの画像は百科事典の目的に合いません</string>
-  <string name="uploaded_by_myself">私本人が%1$sにアップロードし、少なくとも%2$d件の記事で使用されました。</string>
   <string name="no_uploads">コモンズへようこそ！\n\n追加ボタンを押して、ぜひご自分のメディアの初投稿をしましょう。</string>
   <string name="no_categories_selected">カテゴリが選択されていません</string>
   <string name="no_categories_selected_warning_desc">カテゴリを指定しない画像は使用されることがほとんどありません。ほんとうにカテゴリを選択しないまま作業を続けますか？</string>
@@ -465,7 +462,7 @@
   <string name="send_thank_success_message">%1$sさんに感謝を送信しました</string>
   <string name="send_thank_failure_message">%1$sさんへ感謝を送信できませんでした</string>
   <string name="send_thank_failure_title">感謝の送信：失敗</string>
-  <string name="send_thank_toast">%1$sさんに感謝を送信中</string>
+  <string name="send_thank_toast">%1$sへの感謝を送信中</string>
   <string name="review_copyright">著作権のルールを守っていますか？</string>
   <string name="review_category">カテゴリは正しいですか？</string>
   <string name="review_spam">プロジェクト基準に合致していますか？</string>
@@ -474,7 +471,6 @@
   <string name="review_copyright_explanation">ロゴやスクリーショット、映画のポスターの投稿はしばしば著作権違反です。「いいえ」「クリックして削除候補に指定</string>
   <string name="review_thanks_explanation">%1$sさんはあなたから感謝されて勇気をもらいました</string>
   <string name="review_no_category">あれ、これはカテゴリもまだ未定ですね！</string>
-  <string name="review_category_explanation">この画像は%1$s 件のコテゴリに分類されています。</string>
   <string name="review_spam_report_question">これは次の理由により該当しません。</string>
   <string name="review_c_violation_report_question">これは次の理由により著作権違反です。</string>
   <string name="review_thanks_yes_button_text">次の画像</string>
@@ -528,6 +524,7 @@
   <string name="delete_helper_ask_spam_selfie">どの記事にも使われていない自撮り</string>
   <string name="delete_helper_ask_spam_blurry">完全にぼやけている</string>
   <string name="delete_helper_ask_spam_nonsense">無意味、どの記事にも全く使えない</string>
+  <string name="delete_helper_ask_spam_other">それ以外</string>
   <string name="delete_helper_ask_reason_copyright_press_photo">広報用の写真</string>
   <string name="delete_helper_ask_reason_copyright_internet_photo">インターネットで拾った無関係な画像です</string>
   <string name="delete_helper_ask_reason_copyright_logo">ロゴ</string>
@@ -758,7 +755,7 @@
   </plurals>
   <string name="multiple_files_depiction">複数アップロードではすべての画像が同一のカテゴリおよび題材となります。画像が題材およびカテゴリを共有していない場合、個別のアップロードを複数実施してください。</string>
   <string name="multiple_files_depiction_header">複数アップロードに関する注記</string>
-  <string name="nearby_wikitalk">この項目に関する問題をウィキデータに報告</string>
+  <string name="nearby_report_problem">この項目に関する問題をウィキデータに報告</string>
   <string name="please_enter_some_comments">コメントを入力してください</string>
   <string name="talk">トーク</string>
   <string name="other_problem_or_information_please_explain_below">その他の問題または情報 (以下に説明してください)。</string>

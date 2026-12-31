@@ -34,6 +34,7 @@
 * Josuert
 * Juanman
 * Keneth Urrutia
+* Kookoriko
 * Ktranz
 * Laquin
 * Luisangelrg
@@ -91,10 +92,6 @@
     <item quantity="one">%1$d carga</item>
     <item quantity="other">%1$d cargas</item>
   </plurals>
-  <plurals name="share_license_summary">
-    <item quantity="one">Esta imagen se publicará bajo la licencia %1$s</item>
-    <item quantity="other">Estas imágenes se publicarán bajo la licencia %1$s</item>
-  </plurals>
   <plurals name="upload_count_title">
     <item quantity="one">%1$d Subida</item>
     <item quantity="other">%1$d Subidas</item>
@@ -134,7 +131,6 @@
   <string name="upload_completed_notification_title">¡Se ha subido %1$s!</string>
   <string name="upload_completed_notification_text">Pulsa para ver tu subida</string>
   <string name="upload_progress_notification_title_start">Empezando la subida de %1$s</string>
-  <string name="upload_progress_notification_title_in_progress">Subiendo %1$s</string>
   <string name="upload_progress_notification_title_finishing">Finalizando la subida de %1$s</string>
   <string name="upload_failed_notification_title">Error al cargar %1$s</string>
   <string name="upload_paused_notification_title">Falló la subida de %1$s</string>
@@ -461,12 +457,14 @@
   <string name="deletion_reason_bad_for_my_privacy">Me di cuenta que es malo para mi privacidad</string>
   <string name="deletion_reason_no_longer_want_public">Cambié de opinión, no quiero que siga siendo visible públicamente</string>
   <string name="deletion_reason_not_interesting">Lo sentimos, esta imagen no es interesante para una enciclopedia</string>
-  <string name="uploaded_by_myself">Subido por mí en %1$s, usado en %2$d artículo(s) al menos.</string>
   <string name="no_uploads">Te damos la bienvenida a Commons.\n\nCarga tu primer archivo mediante el botón Añadir.</string>
   <string name="no_categories_selected">No hay categorías seleccionadas</string>
   <string name="no_categories_selected_warning_desc">Las imágenes sin categorías raramente se pueden usar. ¿Seguro que quieres continuar sin seleccionar ninguna categoría?</string>
   <string name="no_depictions_selected">No se han seleccionado representaciones</string>
   <string name="no_depictions_selected_warning_desc">Las imágenes con dibujos se encuentran más fácilmente y es más probable que se usen. ¿Está seguro de que quieres seguir sin seleccionar dibujos?</string>
+  <string name="depictions_choose_from_map">Seleccionar desde el mapa</string>
+  <string name="depictions_map_confirm">Confirmar</string>
+  <string name="depictions_map_no_photo_location">La foto no tiene ubicación, muestra tu ubicación actual.</string>
   <string name="back_button_warning">Cancelar la carga</string>
   <string name="back_button_warning_desc">usar el botón de retroceso cancelará esta carga y perderá el progreso</string>
   <string name="back_button_continue">Continuar la carga</string>
@@ -519,7 +517,6 @@
   <string name="review_copyright_explanation">Los logotipos, las capturas de pantalla y los pósteres de películas son habitualmente infracciones a los derechos de autor.\n Toca NO para nominar esta imágen para borrado</string>
   <string name="review_thanks_explanation">Tu apreciación animara a %1$s</string>
   <string name="review_no_category">¡Oh, esto ni siquiera esta categorizado!</string>
-  <string name="review_category_explanation">Esta imagen esta dentro de %1$s categorías.</string>
   <string name="review_spam_report_question">Esta fuera del alcance porque es</string>
   <string name="review_c_violation_report_question">Es una violación de derechos de autor porque es</string>
   <string name="review_thanks_yes_button_text">Imagen siguiente</string>
@@ -572,6 +569,7 @@
   <string name="delete_helper_ask_spam_selfie">un autorretrato que no tiene uso en ningún artículo</string>
   <string name="delete_helper_ask_spam_blurry">completamente borrosa</string>
   <string name="delete_helper_ask_spam_nonsense">sinsentido, totalmente inservible para cualquier artículo</string>
+  <string name="delete_helper_ask_spam_other">Otra</string>
   <string name="delete_helper_ask_reason_copyright_press_photo">Fotografía para prensa</string>
   <string name="delete_helper_ask_reason_copyright_internet_photo">Foto cualquiera tomada de internet</string>
   <string name="delete_helper_ask_reason_copyright_logo">Logo</string>
@@ -826,7 +824,7 @@
   </plurals>
   <string name="multiple_files_depiction">Recuerde que todas las imágenes en una carga múltiple tienen la misma categoría y representación. Si las imágenes no comparten representación y categoría, haga varias cargas por separado.</string>
   <string name="multiple_files_depiction_header">Nota sobre cargas múltiples</string>
-  <string name="nearby_wikitalk">Informar a Wikidata sobre un problema relacionado con este elemento</string>
+  <string name="nearby_report_problem">Informar a Wikidata sobre un problema relacionado con este elemento</string>
   <string name="please_enter_some_comments">Por favor, escriba algunos comentarios.</string>
   <string name="talk">Discusión</string>
   <string name="write_something_about_the_item">Escriba algo sobre el elemento \'%1$s\'. Será visible públicamente.</string>
@@ -870,4 +868,5 @@
   <string name="image_tag_line_created_and_uploaded_by">Creado y cargado por: %1$s</string>
   <string name="image_tag_line_created_by_and_uploaded_by">Creado por %1$s y cargado por %2$s</string>
   <string name="nominated_for_deletion_btn">Nominar para borrado</string>
+  <string name="license_cc0_description">Sin derechos de autor. Usted cede todos los derechos para que cualquier persona pueda usar esta obra como desee.</string>
 </resources>
